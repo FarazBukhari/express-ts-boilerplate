@@ -1,0 +1,8 @@
+{
+    "welcome": "Welcome",
+    "auth": {
+        "login_success": "Logged in successfully",
+        "register_success": "User registered successfully",
+        "forbidden": "You are not allowed to perform this action"
+    }
+}
